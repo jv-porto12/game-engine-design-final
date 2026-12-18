@@ -15,3 +15,5 @@ shape = SubResource("RectangleShape2D_rtl8c")
 [node name="ColorRect" type="ColorRect" parent="." unique_id=816430073]
 offset_right = 10.0
 offset_bottom = 10.0
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

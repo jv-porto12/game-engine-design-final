@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://daokbigrqof4f"]
 
 [ext_resource type="Script" uid="uid://bwtbrotgr4agg" path="res://scripts/player.gd" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://c73j7ogs45uug" path="res://scripts/grid.gd" id="2_0wfyh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_udn2f"]
 
@@ -30,3 +31,7 @@ offset_bottom = 1080.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
+
+[node name="Grid" type="Node2D" parent="." unique_id=850711284]
+position = Vector2(475, 600)
+script = ExtResource("2_0wfyh")

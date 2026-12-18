@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dqdx6exs2ffrx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_decaq"]
+
+[node name="alien" type="Area2D" unique_id=1102414874]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2145552610]
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_decaq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=326299244]
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 1, 0, 1)
