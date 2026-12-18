@@ -7,6 +7,9 @@ Enemy factory that chooses between 3 enemy types; BASIC, FAST & SPECIAL. Each en
 --- STATE ---
 Base "AlienState" script. Enemies have 2 states, attack and idle
 
+--- POOLING ---
+Attempted to create an ememy pool for spawned aliens. I have the finished AlienPool script, no functionality however. 
+
 Referecnes:
 https://circleseven.co.uk/category/retro-computing/ - Mainly used for general scene setup
 Arena Protocol, my Semester long project - Mainly used for design patterns
