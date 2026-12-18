@@ -6,9 +6,9 @@ const ROWS = 5
 const SPACING = 120
 
 enum EnemyType {
-	GREEN,
-	RED,
-	YELLOW
+	BASIC,
+	FAST,
+	SPECIAL
 }
 
 func create_enemy(
@@ -19,15 +19,15 @@ func create_enemy(
 	
 	match enemy_type:
 		
-		EnemyType.GREEN:
+		EnemyType.BASIC:
 			enemy.score_value = 10
 			enemy.modulate = Color("0da900ff")
 			
-		EnemyType.RED:
+		EnemyType.FAST:
 			enemy.score_value = 20
 			enemy.modulate = Color("#B22222")
 			
-		EnemyType.YELLOW:
+		EnemyType.SPECIAL:
 			enemy.score_value = 30
 			enemy.modulate = Color("ffff00ff")
 

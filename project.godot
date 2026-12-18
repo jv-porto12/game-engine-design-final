@@ -15,6 +15,10 @@ run/main_scene="uid://daokbigrqof4f"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+WaveManager="*uid://bykebr8pltd32"
+
 [display]
 
 window/size/viewport_width=1920
